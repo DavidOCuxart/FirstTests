@@ -1,0 +1,14 @@
+{
+  "name": "parabank-framework",
+  "version": "1.0.0",
+  "description": "Entrega prueba tecnica",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "David",
+  "license": "ISC",
+  "dependencies": {
+    "cypress": "^15.5.0"
+  }
+}

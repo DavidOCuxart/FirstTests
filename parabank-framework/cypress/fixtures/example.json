@@ -1,0 +1,8 @@
+{
+  "username": "john",
+  "password": "demo",
+  "originAccount": "15009",
+  "destAccount": "54321",
+  "totalAmount": "1",
+  "accountType": "CHECKING"
+}
